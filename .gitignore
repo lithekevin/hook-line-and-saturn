@@ -1,0 +1,15 @@
+# Made by the build, the tests and the packaging
+/Binaries/
+/Intermediate/
+/DerivedDataCache/
+/Saved/
+/dist/
+/Backups/
+/Art/previews/
+/Build/Windows/FileOpenOrder/
+__pycache__/
+*.pyc
+*.log
+.vs/
+*.sln
+*.slnx

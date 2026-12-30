@@ -1,0 +1,36 @@
+# how long a frame takes, from the first pebble to the last planet
+3 perf start small
++4 perf stop small
++0.1 mass 5e9
++0.1 levels 40
++0.1 stars 30
++0.1 machines 5
++0.1 place
++0.1 place
++0.1 moon 0 4 0
++0.1 moon 1 9 1
++0.1 bot 0.9
++4 perf start busy
++6 perf stop busy
++0.1 shot 01_busy
++0.1 shower
++1.5 perf start shower
++5 perf stop shower
++0.1 bot off
++0.1 sector 4
++0.1 mass 2e26
++0.1 levels 200
++0.1 stars 48
++0.1 machines 60
++0.1 place
++0.1 place
++0.1 place
++0.1 bot 0.9
++5 perf start last
++6 perf stop last
++0.1 shot 02_last
++0.1 camera 0 -330 160 0 0 0 60
++2 perf start space
++3 perf stop space
++0.1 shot 03_space
++0.2 quit

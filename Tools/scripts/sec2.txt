@@ -1,0 +1,25 @@
+# sector 2: ground, sky, the Whopper all the way down, and what is left
+1.5 sector 2
++0.2 tier 7
++0.1 levels 40 190
++0.1 machines 20
++0.1 place
++0.1 stars 40
++0.6 look 8 30
++0.5 shot 01_ground
++0.1 look 45 30
++0.4 shot 02_sky
++0.1 look 42 180
++0.1 whopper
++8.6 shot 03_fight
++0.1 anchors
++1.4 shot 04_heave
++0.1 heave
++0.8 shot 05_fall
++2.2 shot 06_fall
++1.6 shot 07_fall
++0.7 shot 08_impact
++2.6 shot 09_nova
++2.4 shot 10_boom
++2.6 shot 11_card
++0.1 quit

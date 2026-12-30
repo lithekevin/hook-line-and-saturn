@@ -1,0 +1,75 @@
+# the whole game from the first pebble on, eight times as fast, played by the test player
+1 exec t.MaxFPS 240
++0.1 bot 0.4 finish
++0.1 speed 8
+180 status
+360 status
+540 status
+720 status
+900 status
++1 shot s015
+1080 status
+1260 status
+1440 status
+1620 status
+1800 status
++1 shot s030
+1980 status
+2160 status
+2340 status
+2520 status
+2700 status
++1 shot s045
+2880 status
+3060 status
+3240 status
+3420 status
+3600 status
++1 shot s060
+3780 status
+3960 status
+4140 status
+4320 status
+4500 status
++1 shot s075
+4680 status
+4860 status
+5040 status
+5220 status
+5400 status
++1 shot s090
+5580 status
+5760 status
+5940 status
+6120 status
+6300 status
++1 shot s105
+6480 status
+6660 status
+6840 status
+7020 status
+7200 status
++1 shot s120
+7380 status
+7560 status
+7740 status
+7920 status
+8100 status
++1 shot s135
+8280 status
+8460 status
+8640 status
+8820 status
+9000 status
++1 shot s150
+9180 status
+9360 status
+9540 status
+9720 status
+9900 status
++1 shot s165
+10080 status
+10260 status
+10440 status
+10620 status
++5 quit

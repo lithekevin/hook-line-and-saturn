@@ -1,0 +1,31 @@
+# the first two planets with drawing, eight times as fast, a status every minute
+1 bot 0.5 finish
++0.1 speed 8
+60 status
+120 status
+180 status
+240 status
+300 status
+360 status
+420 status
+480 status
+540 status
+600 status
+660 status
+720 status
+780 status
+840 status
+900 status
+960 status
+1020 status
+1080 status
+1140 status
+1200 status
+1260 status
+1320 status
+1380 status
+1440 status
+1500 status
+1560 status
+1620 status
++0.2 quit

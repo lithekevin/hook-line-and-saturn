@@ -1,0 +1,21 @@
+# addresses that lead nowhere
+2 click 250 558
++0.6 shot 01_join
++0.1 click 960 268
++0.2 type not an address
++0.2 click 1525 266
++0.8 ui
++0.1 shot 02_nonsense
++0.5 click 960 268
++0.2 type AAAA-BBBB
++0.2 click 1525 266
++0.8 ui
++0.1 shot 03_wrong_code
++0.5 click 960 268
++0.2 type 127.0.0.1:24999
++0.2 click 1525 266
++1.5 ui
++0.1 shot 04_trying
++26 ui
++0.1 shot 05_nobody
++0.2 quit

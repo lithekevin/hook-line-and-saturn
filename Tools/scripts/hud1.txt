@@ -1,0 +1,14 @@
+# the start, a hint, a catch on the line, the landing card
+2 shot 01_start
++0.2 bot 0.85
++1.2 shot 02
++1.2 shot 03
++1.2 shot 04
++1.2 shot 05
++1.2 shot 06
++1.2 shot 07
++1.2 shot 08
++1.2 shot 09
++1.2 shot 10
++1.2 shot 11
++1 quit

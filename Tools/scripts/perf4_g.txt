@@ -1,0 +1,9 @@
+# one of the guests
+1 bot 0.75
++12 perf start guest_four
++8 perf stop guest_four
++0.1 shot 01_guest
++3 perf start guest_shower
++4 perf stop guest_shower
++0.1 status
++0.1 quit

@@ -1,0 +1,117 @@
+HOOK, LINE & SATURN
+A game about fishing for planets, for one to four
+
+Unpack the whole zip first, then start HookLineSaturn.exe. The first start takes
+a little longer than the later ones.
+
+Windows may say that it protected your PC, because it does not know this
+program. Press "More info", then "Run anyway".
+
+
+THE IDEA
+You live on a very small planet, and things drift past.
+
+  Hold the left mouse button      the harpoon grabs the nearest thing
+  Keep holding and look around    it is a wrecking ball now: whatever it hits
+                                  comes loose and sticks to it
+  Let go                          everything comes crashing down at once
+
+Every thing on the line makes all the others worth more. The line holds only so
+many. A few more pay even better, but then it starts to tear: let go in time.
+Look at the ground while you hold and you whip the haul down yourself, which
+pays up to 30% extra.
+
+Home gets heavier, so bigger things come by. The last catch is Saturn.
+
+Once you are heavy enough, call the big one from the workshop. It holds on to
+golden mooring posts: swing into them as hard as you can until all are gone.
+Friends who are far away fly over by themselves.
+Then pull together, on the beat. It lands, your planet goes out with a bang, and
+you start on a new one with everything you have learned. One planet takes a
+quarter of an hour or so, the whole trip to Saturn an evening.
+
+
+WHAT THINGS DO
+  Rock         sticks.
+  Metal        makes your haul magnetic: more things jump onto it.
+  Ice          bursts into splinters that hit whatever is close.
+  Crystal      shatters and makes the whole haul worth more.
+  Living       fills the frenzy bar at the top four times as fast.
+  Odd          boots, pianos, ducks: worth three.
+  Red ring     explodes and brings down everything around it.
+  Comets       fast, worth five. Giants take several hits.
+
+When the bar is full, everybody gets a feeding frenzy: for a while no line can
+tear, everything breaks at the first hit and pays double.
+
+Two stars of The Shepherd on the star chart make moons: Mooring Rope keeps a
+whole haul in orbit (Q). With Moon Walk you can click on a moon and stand on it.
+Your line reaches further up there, and Space brings you back down.
+
+
+CONTROLS (all of them can be changed under Settings, Keys)
+  W A S D         run                      Tab     workshop
+  Space           jump, hold to fly        B       build
+  Mouse left      harpoon, swing, let go   C       star chart
+                  on far ground: go there  E       use, pick up, pat
+  Mouse right     boomerang (star chart)   Q       keep a haul as a moon
+  Mouse middle    point at something       F       your trade's ability
+  Mouse wheel     zoom, turn a machine     Enter   chat
+  1 to 7          buy upgrades, hold the   F1-F4   wave, dance, cheer ...
+                  key to keep buying
+A gamepad works too, without any setup.
+
+
+PLAYING WITH FRIENDS
+Everybody needs the same version of this folder. One of you hosts: their planet,
+their save. The others keep their hats and their name.
+
+  Over Steam (easiest, works through any router)
+    Steam has to be running and signed in on every computer, before the game.
+    Host: Play, pick a planet, "Friends over Steam". Read the code on the Crew
+    page to your friends. They choose "Join friends" and type it.
+    Steam will tell your friends list that you are playing "Spacewar". That is
+    the name Steam gives to games that are not in its shop.
+
+  In the same house
+    Host: Play, pick a planet, "Local network or address". On the other
+    computers the planet appears by itself under "Join friends".
+
+  Over the internet without Steam
+    Host the same way. Your router has to pass UDP port 24777 on to your
+    computer. Friends type your public address.
+
+Windows asks the host once whether the game may use the network. Press Allow, or
+nobody can join. (UDP 24777 is the game, UDP 24790 is how computers in the same
+house find each other.)
+
+You can also start alone and open the planet later, on the Crew page.
+
+
+SAVES
+Saved every 30 seconds and when you leave. They are in
+  %LOCALAPPDATA%\HookLineSaturn\Saved\Worlds
+with a copy of the one before. Copy the folder to keep it safe or to move it to
+another computer. Machines keep working for up to 8 hours while you are away.
+
+Planets from version 1 can still be opened. The almanac, pearls and hats stay,
+the trip starts again, because hardly a number in the game is the same. The old
+file is kept next to the new one, with .v1 at the end of its name.
+
+
+IF SOMETHING IS WRONG
+  Slow            Settings, Picture: lower the quality, or set a frame limit.
+  Will not start  Run Engine\Extras\Redist\en-us\vc_redist.x64.exe once, and
+                  update the graphics driver. Still nothing: start it with
+                  -dx11 behind the name of the exe.
+  Nobody can join Check that all have the same version. If you once pressed
+                  Cancel when Windows asked about the network: Windows Security,
+                  Firewall, "Allow an app through firewall", tick the game.
+
+
+Hook, Line & Saturn uses Unreal(R) Engine. Unreal(R) is a trademark or
+registered trademark of Epic Games, Inc. in the United States of America and
+elsewhere.
+Unreal(R) Engine, Copyright 1998-2026, Epic Games, Inc. All rights reserved.
+Typefaces: Alfa Slab One, Bowlby One, Barlow Semi Condensed and Zilla Slab,
+under the SIL Open Font License. The licence texts are in the folder "licenses".

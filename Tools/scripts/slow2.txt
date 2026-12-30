@@ -1,0 +1,14 @@
+# the second planet with drawing, eight times as fast, with the line about the balance
+0.3 watch 60 news
+0.3 load w5_2
+1 bot 0.5 finish
++0.1 speed 8
+150 status
+300 status
+450 status
+600 status
+750 status
+900 status
+1050 status
+1200 status
+1300 quit

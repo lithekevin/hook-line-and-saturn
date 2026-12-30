@@ -1,0 +1,6 @@
+# real click messages come from window.ps1 -Click "5:333,645;8:1992,407;11:1467,540": Play, the first planet, Just me
+1 window
+14 bot 0.9
+26 shot 01
+26.5 status
++0.2 quit

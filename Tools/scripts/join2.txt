@@ -1,0 +1,28 @@
+# joining somebody from the title screen: name, address, Join, fish for a while, leave again
+2 click 262 1012
++0.2 type Ada
++0.2 key Enter
++0.3 click 250 558
++0.8 shot 01_found
++0.1 click 960 268
++0.2 type 127.0.0.1:24777
++0.2 click 1525 266
++6 ui
++0.1 status
++0.1 shot 02_landed
++0.2 bot 0.8 noshop
++14 status
++0.1 shot 03_playing
++0.1 bot off
++0.3 key Tab
++0.6 shot 04_workshop
++0.1 click 1104 289
++0.8 status
++0.1 shot 05_bought
++0.1 key Tab
++0.4 key Escape
++0.6 shot 06_menu
++0.2 click 960 676
++4 ui
++0.1 shot 07_title
++0.2 quit

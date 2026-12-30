@@ -1,0 +1,50 @@
+# host of a crew of four, the whole way at four times speed
+1 exec t.MaxFPS 90
++0.1 bot 0.8 finish
+24 speed 4
+180 status
+360 status
++1 shot c006
+540 status
+720 status
++1 shot c012
+900 status
+1080 status
++1 shot c018
+1260 status
+1440 status
++1 shot c024
+1620 status
+1800 status
++1 shot c030
+1980 status
+2160 status
++1 shot c036
+2340 status
+2520 status
++1 shot c042
+2700 status
+2880 status
++1 shot c048
+3060 status
+3240 status
++1 shot c054
+3420 status
+3600 status
++1 shot c060
+3780 status
+3960 status
++1 shot c066
+4140 status
+4320 status
++1 shot c072
+4500 status
+4680 status
++1 shot c078
+4860 status
+5040 status
++1 shot c084
+5220 status
+5400 status
++1 shot c090
++6 quit

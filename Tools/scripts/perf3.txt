@@ -1,0 +1,16 @@
+# the last sector with a busy test player, printing what slow frames are made of
+2 sector 4
++0.1 mass 2e26
++0.1 levels 200
++0.1 stars 48
++0.1 machines 60
++0.1 place
++0.1 place
++0.1 place
++0.1 bot 0.9
++3 exec t.HitchFrameTimeThreshold 40
++0.1 exec stat dumphitches
++0.2 camera 0 -330 160 0 0 0 60
++0.1 perf start space
++4 perf stop space
++0.2 quit

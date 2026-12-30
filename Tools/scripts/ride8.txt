@@ -1,0 +1,47 @@
+# down from a moon with a click on the planet: three different ways to look
+0.5 load w5_3
++0.3 stars 48
++0.3 mass 3000000000
++0.1 levels 12 78
++0.5 moon 0 5 0
++8 ride 0
++4 status
++0.1 look -62 40
++0.5 shot a1
++0.1 hold LeftMouseButton 0.15
++0.15 status
++0.15 status
++0.2 status
++0.2 shot a2
++0.3 status
++1.5 status
++0.1 shot a3
++1 ride 0
++4 look -35 40
++0.5 shot b1
++0.1 hold LeftMouseButton 0.15
++0.15 status
++0.15 status
++0.2 status
++0.2 shot b2
++0.3 status
++1.5 status
++0.1 shot b3
++1 ride 0
++4 look -72 40
++0.5 shot c1
++0.1 hold LeftMouseButton 0.15
++0.15 status
++0.15 status
++0.2 status
++0.2 shot c2
++0.3 status
++1.5 status
++0.1 shot c3
++1 ride 0
++4 key SpaceBar
++0.15 status
++0.4 shot d1
++0.5 status
++1 shot d2
++0.2 quit

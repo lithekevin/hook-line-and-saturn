@@ -1,0 +1,14 @@
+# window modes in a real window
+2 window
++0.2 shot 01_start
++0.5 mode 2
++1.5 window
++0.2 shot 02_window
++0.8 mode 1
++1.5 window
++0.2 shot 03_borderless
++0.8 mode 2
++1.5 window
++1 mode 1
++1.5 window
++0.5 quit

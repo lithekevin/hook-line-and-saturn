@@ -1,0 +1,19 @@
+# a guest who plays along
+0.5 exec t.MaxFPS 60
++0.5 bot 0.75 noshop
++7 status
++2 shot 01
++1 shot 02
++1 shot 03
++1 status
++3 perf start guest
++8 perf stop guest
++3 shot 04
++2 shot 05
++2 shot 06
++2 status
++3 shot 07
++12 shot 08
++4 shot 09
++3 status
++60 quit

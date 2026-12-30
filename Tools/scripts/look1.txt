@@ -1,0 +1,9 @@
+# the first look: what a new player sees
+3 shot a0
++0.2 look 35
++0.6 shot a1
++0.2 bot 0.8
++3 shot a2
++2 shot a3
++3 shot a4
++0.5 quit

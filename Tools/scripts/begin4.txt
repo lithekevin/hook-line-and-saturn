@@ -1,0 +1,17 @@
+# what the first minute of a later trip looks like
+0.3 load d4_4
++0.3 bot 0.5 finish
++0.1 status
++3 shot 01
++3 status
++4 shot 02
++4 status
++6 shot 03
++4 status
++6 shot 04
++4 status
++6 shot 05
++4 status
++6 shot 06
++4 status
++1 quit

@@ -1,0 +1,20 @@
+# plants on a small, a middling and the largest planet, near and from afar
+3 mass 5e9
++0.1 stars 30
++2.5 shot 01_mid
++0.1 camera 0 -90 45 0 0 5 60
++1.0 shot 02_mid_far
++0.1 camera off
++0.1 sector 4
++0.1 mass 2e26
++0.1 stars 48
++3 shot 03_last
++0.1 goto 0.7 0.7 0.1
++2 shot 04_last_side
++0.1 camera 0 -330 160 0 0 0 60
++2 shot 05_last_far
++0.1 camera off
++0.1 bot 0.9
++0.1 levels 200
++8 shot 06_last_bot
++0.2 quit

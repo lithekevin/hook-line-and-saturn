@@ -1,0 +1,10 @@
+# the second planet in the finished game, eight times as fast, with the line about the balance
+0.3 watch 60 news
+0.3 load w5_2
+1 bot 0.5 finish
++0.1 speed 8
+200 status
+400 status
+600 status
+800 status
+900 quit

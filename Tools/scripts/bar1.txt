@@ -1,0 +1,11 @@
+# the strip of upgrades: every one open, some can be paid, some not, one is full
+0.5 load w5_3
++0.3 levels 11 1250
++0.2 mass 3000000000
++0.2 purse 9000000
++1.5 shot 01
++0.1 hold Gamepad_DPad_Right 0.1
++0.4 hold Gamepad_DPad_Right 0.1
++0.4 hold Gamepad_DPad_Right 0.1
++0.6 shot 02_pad
++0.2 quit

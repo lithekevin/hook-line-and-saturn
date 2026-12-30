@@ -1,0 +1,25 @@
+# two friends at home, me on the other side of the planet, and the big one is called: do I fly over
+0.5 exec t.MaxFPS 60
++0.1 sector 2
++0.1 mass 4e21
++0.1 levels 14 236
++0.1 stars 48
++0.1 machines 30
++0.2 friends 2 0.5
++0.5 goto 0.3 0.2 -1
++2 status
++0.2 whopper
++0.5 shot g01
++0.5 shot g02
++0.5 shot g03
++0.5 shot g04
++0.5 shot g05
++0.5 shot g06
++0.5 shot g07
++0.5 shot g08
++0.7 shot g09
++0.1 status
++4 shot g10
++4 shot g11
++0.1 status
++0.5 quit

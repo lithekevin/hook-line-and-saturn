@@ -1,0 +1,25 @@
+# the last boss, as a test player meets it
+0.3 load d4_5
++0.3 mass 1.6e26
++0.1 levels 14 245
++0.1 stars 44
++0.1 machines 60
++0.1 place
++0.1 place
++0.1 place
++0.2 bot 0.5 finish noshop
++4 whopper
++4 shot 01_coming
++5 shot 02_fight
++2 shot 03
++2 shot 04
++2 shot 05
++3 shot 06
++3 shot 07
++3 shot 08
++3 shot 09
++3 shot 10
++3 shot 11
++3 shot 12
++1 status
++0.2 quit

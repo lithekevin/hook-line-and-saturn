@@ -1,0 +1,23 @@
+# a planet that is well under way
+1.5 mass 3e8
++0.1 purse 45600
++0.1 levels 18
++0.1 machines 12
++0.1 place
++0.1 stars 30
++0.1 contracts
++0.1 streak 7
++0.3 say Hello from the little planet
++0.6 look 30 20
++0.6 shot 01_mid
++0.2 shower
++2 shot 02_shower
++0.2 build 1
++0.8 look -25 30
++0.5 shot 03_place
++0.1 key Escape
++0.3 bot 0.9
++4 shot 04_bot
++4 shot 05_bot
++4 shot 06_bot
++1 quit

@@ -1,0 +1,24 @@
+# the first five minutes the way somebody new and not very good sees them
+2 bot 0.25 finish
++4 shot 01
++4 shot 02
++4 shot 03
++5 shot 04
++6 shot 05
++7 shot 06
++8 shot 07
++10 shot 08
++10 shot 09
++0.1 status
++15 shot 10
++15 shot 11
++20 shot 12
++0.1 status
++25 shot 13
++30 shot 14
++30 shot 15
++0.1 status
++40 shot 16
++40 shot 17
++0.1 status
++0.2 quit

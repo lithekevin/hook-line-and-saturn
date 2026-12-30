@@ -1,0 +1,41 @@
+# real keyboard and mouse on a small planet
+3 status
++0.1 turn 40 0 10
++0.6 status
++0.1 turn 0 -30 10
++0.6 status
++0.1 hold W 1.5
++0.7 status
++1.2 hold SpaceBar 0.3
++0.25 status
++1.5 hold D 0.8
++1 key Tab
++0.6 ui
++0.2 shot 01_tab
++0.2 key Tab
++0.5 ui
++0.2 key C
++0.7 shot 02_chart
++0.1 ui
++0.2 key Escape
++0.6 ui
++0.2 key B
++0.6 ui
++0.2 shot 03_build
++0.2 key Escape
++0.6 key Enter
++0.4 ui
++0.1 type Anybody seen my piano
++0.4 shot 04_chat
++0.2 key Enter
++0.5 ui
++0.3 key One
++0.5 shot 05_emote
++0.5 key F
++0.4 shot 06_ability
++0.4 wheel 960 540 -1
++0.3 status
++0.2 key Escape
++0.6 ui
++0.2 shot 07_menu
++0.2 quit

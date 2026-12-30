@@ -1,0 +1,4 @@
+# the same planet once more, and the list of planets
+2 status
++0.3 shot 01_again
++0.2 quit

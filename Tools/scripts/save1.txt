@@ -1,0 +1,30 @@
+# a new planet from the title screen, played for a while, left and found again
+2 click 250 484
++0.6 click 1494 305
++0.7 shot 01_host
++0.1 click 798 257
++0.2 type Pebble Beach
++0.3 shot 02_named
++0.1 click 1100 405
++4 shot 03_landed
++0.2 status
++3 shot 04_landed
++0.1 bot 0.8
++14 shot 05_played
++0.1 bot off
++0.1 mass 45000
++0.1 levels 9
++0.1 machines 4
++0.1 place
++0.1 stars 7
++0.1 moon 0 4 1
++0.4 status
++0.2 menu
++0.5 click 960 676
++3 click 250 484
++0.7 shot 06_worlds
++0.2 click 1494 305
++0.6 click 1100 405
++3.5 status
++0.3 shot 07_again
++0.2 quit

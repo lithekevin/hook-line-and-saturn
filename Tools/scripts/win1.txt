@@ -1,0 +1,8 @@
+# first start in a real window: what does it look like, how fast is it
+3 status
++0.2 ui
++0.1 shot 01_title
++0.5 click 250 632
++0.8 shot 02_settings
++3 status
++0.5 quit

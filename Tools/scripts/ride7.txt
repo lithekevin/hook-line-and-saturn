@@ -1,0 +1,24 @@
+# swinging from a moon with the real mouse button
+0.5 load w5_3
++0.3 stars 48
++0.3 mass 3000000000
++0.1 levels 12 78
++0.5 moon 0 5 0
++9 aim 5
++0.1 hold LeftMouseButton 4
++2.5 status
++0.1 shot g1
++3 ride 0
++3 status
++0.3 aim 9
++0.1 hold LeftMouseButton 4.5
++1.2 shot m1
++1 shot m2
++1.2 status
++0.1 shot m3
++1.1 shot m4
++0.3 shot m5
++0.5 shot m6
++0.7 shot m7
++0.5 status
++0.2 quit

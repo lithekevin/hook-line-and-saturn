@@ -1,0 +1,5 @@
+# somebody who is not let in
+2 ui
++2 ui
++0.2 shot 01
++0.2 quit

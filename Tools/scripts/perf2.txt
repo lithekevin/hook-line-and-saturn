@@ -1,0 +1,18 @@
+# where the pauses come from: the far view, with and without anything happening
+2 sector 4
++0.1 mass 2e26
++0.1 levels 200
++0.1 stars 48
++0.1 machines 60
++0.1 place
++3 perf start near
++3 perf stop near
++0.1 camera 0 -330 160 0 0 0 60
++0.1 perf start far
++4 perf stop far
++0.1 perf start far2
++4 perf stop far2
++0.1 camera off
++0.1 perf start back
++3 perf stop back
++0.1 quit

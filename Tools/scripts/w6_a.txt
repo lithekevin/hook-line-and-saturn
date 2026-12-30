@@ -1,0 +1,13 @@
+# a guest who rides moon 0
+0.5 exec t.MaxFPS 60
++0.5 bot 0.6 noshop
+12 ride 0 60
++3 shot a1
++4 shot a2
++4 shot a3
++3 status
++14 shot a4
++4 shot a5
++4 shot a6
++4 status
++60 quit

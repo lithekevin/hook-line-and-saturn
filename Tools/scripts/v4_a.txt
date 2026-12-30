@@ -1,0 +1,20 @@
+# a guest somewhere else on the planet
+0.5 exec t.MaxFPS 60
++4 goto 0.3 0.2 -1
+25.0 shot g01
+25.6 shot g02
+26.1 shot g03
+26.6 shot g04
+27.2 shot g05
+27.8 shot g06
+28.3 shot g07
+28.9 shot g08
+29.4 shot g09
+29.9 shot g10
+30.5 shot g11
+31.1 shot g12
++0.2 status
++1.5 bot 0.6 noshop
++8 shot g13
++6 status
++80 quit

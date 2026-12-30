@@ -1,0 +1,29 @@
+# a whole campaign with drawing, eight times as fast: does memory grow, does anything break
+1 exec t.MaxFPS 240
++0.1 bot 0.5 finish
++0.1 speed 8
+150 status
+300 status
+450 status
+600 status
+750 status
+900 status
+1050 status
+1200 status
+1350 status
+1500 status
+1650 status
+1800 status
+1950 status
+2100 status
+2250 status
+2400 status
+2550 status
+2700 status
+2850 status
+3000 status
+3150 status
+3300 status
+3450 status
+3600 status
++0.2 quit

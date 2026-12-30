@@ -1,0 +1,12 @@
+# first look
+3 status
++1 shot 01_start
++0.5 look 35 40
++0.5 shot 02_up
++0.2 look 60 160
++0.5 shot 03_higher
++0.2 look -20 90
++0.5 shot 04_down
++0.2 camera 30 -40 25 0 0 6 55
++0.5 shot 05_far
++0.5 quit

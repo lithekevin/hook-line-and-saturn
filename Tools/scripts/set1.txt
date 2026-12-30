@@ -1,0 +1,21 @@
+# settings by mouse
+2 click 250 632
++0.6 drag 1062 304 1160 304
++0.5 click 955 375
++0.3 drag 1100 444 1300 444
++0.4 click 955 725
++0.4 shot 01_game
++0.1 click 675 224
++0.5 shot 02_picture
++0.1 click 793 224
++0.3 drag 1200 444 1000 444
++0.4 shot 03_sound
++0.1 click 911 224
++0.4 click 950 515
++0.3 shot 04_catch
++0.1 key J
++0.4 shot 05_keys
++0.1 click 557 224
++0.4 click 1541 585
++0.6 shot 06_big
++0.2 quit

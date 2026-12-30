@@ -1,0 +1,17 @@
+# traffic and delay with three busy guests, no pictures
+2 mass 5e9
++0.1 levels 60
++0.1 stars 40
++0.1 machines 12
++0.1 place
++0.1 place
++0.1 place
++0.2 bot 0.85 noshop
++14 status
++3 status
++3 status
++0.1 shower
++4 status
++4 status
++3 status
++0.1 quit

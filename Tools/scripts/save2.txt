@@ -1,0 +1,17 @@
+# lands again after hours away, collects, leaves, deletes the planet
+2 click 250 484
++0.7 shot 01_worlds
++0.1 click 1494 305
++0.6 click 1100 405
++3.5 status
++0.5 shot 02_away
++1 click 960 774
++0.8 menu
++0.5 click 960 676
++3 click 250 484
++0.7 click 1579 230
++0.6 shot 03_delete
++0.1 click 1432 305
++0.6 shot 04_deleted
++0.2 mouse 200 200
++0.2 quit

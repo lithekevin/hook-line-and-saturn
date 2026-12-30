@@ -1,0 +1,11 @@
+# keeps a planet with three moons
+0.5 sector 2
++0.1 mass 4e14
++0.1 levels 14 180
++0.1 stars 48
++0.1 machines 30
++0.3 moon 0 5 0
++0.2 moon 1 8 1
++0.2 moon 2 12 2
++1 keep mm
++0.5 quit

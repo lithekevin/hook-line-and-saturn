@@ -1,0 +1,38 @@
+# how long a frame takes in version 2, from the first pebble to the last fight
+2 bot 0.8 noshop
++3 perf start small
++5 perf stop small
++0.1 mass 5e9
++0.1 levels 14 60
++0.1 stars 34
++0.1 machines 12
++0.1 place
++0.1 place
++4 perf start middle
++6 perf stop middle
++0.1 shot 01_middle
++0.1 fever 1
++2 perf start frenzy
++6 perf stop frenzy
++0.1 shot 02_frenzy
++0.1 sector 4
++0.1 mass 9e25
++0.1 levels 14 245
++0.1 stars 48
++0.1 machines 60
++0.1 place
++0.1 place
++0.1 place
++4 perf start last
++6 perf stop last
++0.1 shot 03_last
++0.1 fever 1
++2 perf start last_frenzy
++6 perf stop last_frenzy
++0.1 shot 04_last_frenzy
++0.1 whopper
++10 perf start fight
++6 perf stop fight
++0.1 shot 05_fight
++0.1 status
++0.2 quit

@@ -1,0 +1,19 @@
+# the first minutes
+1.0 bot 0.35
+2.5 shot f00
+6.0 shot f01
+9.5 shot f02
+13.0 shot f03
+16.5 shot f04
+20.0 shot f05
+23.5 shot f06
+27.0 shot f07
+30.5 shot f08
+34.0 shot f09
+37.5 shot f10
+41.0 shot f11
+44.5 shot f12
+48.0 shot f13
+51.5 shot f14
+55.0 shot f15
+60 quit

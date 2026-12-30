@@ -1,0 +1,26 @@
+# a guest in a crew of four; the host sets the speed
+1 exec t.MaxFPS 60
++0.2 bot 0.7 noshop
+320 status
+680 status
++1 shot c012
+1040 status
+1400 status
++1 shot c024
+1760 status
+2120 status
++1 shot c036
+2480 status
+2840 status
++1 shot c048
+3200 status
+3560 status
++1 shot c060
+3920 status
+4280 status
++1 shot c072
+4640 status
+5000 status
++1 shot c084
+5360 status
++60 quit

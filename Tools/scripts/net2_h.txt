@@ -1,0 +1,26 @@
+# a planet played alone, opened to friends from the crew page while it runs
+1 mass 3e6
++0.1 levels 12 24
++0.1 machines 5
++0.1 place
++0.5 status
++0.2 panel 7
++0.8 shot 01_alone
++0.2 click 1022 545
++1 shot 02_open
++0.2 status
++0.2 close
++0.2 bot 0.8 noshop
++22 status
++0.2 bot off
++0.2 panel 7
++0.8 shot 03_crew
++0.1 click 1077 337
++1.5 shot 04_sent_home
++0.2 status
++0.2 close
++2 menu
++0.6 click 960 676
++3 status
++0.2 shot 05_title
++0.2 quit

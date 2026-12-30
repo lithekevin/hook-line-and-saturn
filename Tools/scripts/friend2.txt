@@ -1,0 +1,5 @@
+# somebody clicks through the title with Windows' own clicks (see -Click of window.ps1)
+9 shot 01
++3 shot 02
++0.2 ui
++0.4 quit

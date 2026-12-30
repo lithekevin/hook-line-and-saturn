@@ -1,0 +1,10 @@
+# into a new planet with Windows' own clicks, a minute of play, then somebody closes the window
+17 shot 01_start
++0.2 status
++0.3 bot 0.35
++8 shot 02
++14 shot 03
++16 shot 04
++20 shot 05
++0.2 status
++60 quit

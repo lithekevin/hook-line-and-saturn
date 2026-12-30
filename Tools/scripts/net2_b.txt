@@ -1,0 +1,15 @@
+# types the address, and is there when the host leaves
+10 click 250 558
++0.5 click 960 268
++0.2 type 127.0.0.1
++0.4 shot 01_typed
++0.1 key Enter
++6 status
++0.3 shot 02_landed
++0.2 look 5 0
++1 say I typed that myself
++0.5 emote 3
++0.6 shot 03
++20 shot 04_host_gone
++0.2 status
++0.2 quit

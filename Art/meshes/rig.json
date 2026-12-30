@@ -1,0 +1,225 @@
+{
+  "character": {
+    "hip_height": 0.4,
+    "neck": [
+      0.0,
+      0.0,
+      0.48
+    ],
+    "shoulder": [
+      0.0,
+      0.288,
+      0.325
+    ],
+    "hip_joint": [
+      0.0,
+      0.126,
+      -0.02
+    ],
+    "eyes": [
+      0.326,
+      0.0,
+      0.282
+    ],
+    "hat": [
+      0.0,
+      0.0,
+      0.6
+    ],
+    "hand": [
+      0.0,
+      0.0,
+      -0.362
+    ],
+    "rod_tip": [
+      1.15,
+      0.0,
+      0.0
+    ],
+    "rod_reel": [
+      0.205,
+      0.0,
+      0.104
+    ],
+    "pack_nozzles": [
+      [
+        -0.345,
+        0.1,
+        -0.062
+      ],
+      [
+        -0.345,
+        -0.1,
+        -0.062
+      ]
+    ]
+  },
+  "machines": {
+    "lighthouse": {
+      "part": "machine_lighthouse_lamp",
+      "mount": [
+        -0.62,
+        0.0,
+        7.16
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "motion": "spin",
+      "height": 8.97,
+      "footprint_radius": 2.3
+    },
+    "drill": {
+      "part": "machine_drill_bit",
+      "mount": [
+        0.0,
+        0.0,
+        2.1
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "motion": "spin and bob",
+      "travel": 0.25,
+      "height": 4.4,
+      "footprint_radius": 2.02
+    },
+    "crusher": {
+      "part": "machine_crusher_rotor",
+      "mount": [
+        0.0,
+        0.0,
+        0.26
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "motion": "spin",
+      "height": 1.48,
+      "footprint_radius": 3.39
+    },
+    "scrapper": {
+      "part": "machine_scrapper_arm",
+      "mount": [
+        -0.35,
+        0.0,
+        2.92
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "motion": "turn",
+      "height": 4.41,
+      "footprint_radius": 2.08
+    },
+    "condenser": {
+      "part": "machine_condenser_fan",
+      "mount": [
+        0.46,
+        0.0,
+        3.72
+      ],
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "motion": "spin",
+      "height": 4.39,
+      "footprint_radius": 1.81
+    },
+    "kiln": {
+      "part": "machine_kiln_crystal",
+      "mount": [
+        0.0,
+        0.0,
+        3.44
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "motion": "spin and bob",
+      "travel": 0.12,
+      "height": 4.1,
+      "footprint_radius": 2.26
+    },
+    "greenhouse": {
+      "part": "machine_greenhouse_sprinkler",
+      "mount": [
+        0.0,
+        0.0,
+        2.02
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "motion": "spin",
+      "height": 2.8,
+      "footprint_radius": 2.25
+    },
+    "press": {
+      "part": "machine_press_hammer",
+      "mount": [
+        0.0,
+        0.0,
+        2.3
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "motion": "slide down and back",
+      "travel": -0.9,
+      "height": 4.5,
+      "footprint_radius": 2.07
+    },
+    "autocaster": {
+      "part": "machine_autocaster_head",
+      "mount": [
+        0.0,
+        0.0,
+        2.05
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "motion": "yaw about axis, pitch about pitch_axis",
+      "pitch_axis": [
+        0,
+        1,
+        0
+      ],
+      "height": 3.13,
+      "footprint_radius": 1.67
+    }
+  },
+  "drone": {
+    "wing_mount": [
+      0.018,
+      0.088,
+      0.042
+    ]
+  },
+  "deckhand": {
+    "rod_tip": [
+      0.69,
+      0.15,
+      0.655
+    ]
+  }
+}

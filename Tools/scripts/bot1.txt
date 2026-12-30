@@ -1,0 +1,14 @@
+# one player, played by the bot, from the very start
+2 bot 0.85
+6 shot 01
++4 shot 02
++4 shot 03
++3 shot 04
++3 shot 05
++3 shot 06
++4 status
++6 shot 07
++6 shot 08
++6 shot 09
++6 status
++1 quit

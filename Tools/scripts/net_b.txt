@@ -1,0 +1,23 @@
+# a guest who looks on, chats, and leaves through the menu
+1 say Hello, nice planet
++0.4 look 5 0
++0.6 status
++0.5 shot 01
++2 look 20 90
++0.5 shot 02
++0.5 emote 1
++0.8 shot 03
++0.5 panel 0
++0.8 shot 04_shop
++0.2 ask 0 0 1
++0.8 shot 05_bought
++0.2 close
++0.5 status
++0.5 menu
++0.6 shot 06_menu
++0.5 status
++0.3 click 960 676
++3 status
++0.2 shot 07_title
++0.5 ui
++0.2 quit

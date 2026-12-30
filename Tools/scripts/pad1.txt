@@ -1,0 +1,27 @@
+# the same with a gamepad
+3 levels 5
++0.1 purse 5000
++0.1 mass 20000
++0.3 status
++0.2 hold Gamepad_LeftY 1.5 1
++0.8 status
++1.0 hold Gamepad_RightX 0.6 0.8
++0.9 status
++0.2 hold Gamepad_RightY 0.8 0.7
++1.0 status
++0.2 hold Gamepad_FaceButton_Bottom 0.2
++0.2 status
++1.2 shot 01_view
++0.2 hold Gamepad_Special_Left 0.1
++0.7 ui
++0.2 hold Gamepad_LeftX 0.5 0.7
++0.7 shot 02_panel
++0.2 hold Gamepad_RightShoulder 0.1
++0.6 ui
++0.2 shot 03_next
++0.2 hold Gamepad_FaceButton_Right 0.1
++0.6 ui
++0.2 hold Gamepad_Special_Right 0.1
++0.7 ui
++0.2 shot 04_menu
++0.2 quit

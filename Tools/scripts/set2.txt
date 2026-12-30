@@ -1,0 +1,10 @@
+# the same settings after a restart: J jumps, the frame rate shows, the interface is large
+3 status
++0.1 hold J 0.2
++0.25 status
++1 hold SpaceBar 0.2
++0.25 status
++0.5 turn 0 -30 5
++0.4 status
++0.2 shot 01
++0.1 quit

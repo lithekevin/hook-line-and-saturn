@@ -1,0 +1,30 @@
+# sheep, one moon there already, a strong angler keeps a catch as a moon with the real keys
+3 mass 6e6
++0.1 levels 30
++0.1 stars 48
++0.1 purse 1e6
++0.1 moon 0 4 0
++2 view moon 0
++0.6 shot 01_moon
++0.1 camera off
++0.1 goto sheep 0
++0.4 shot 05_near
++0.1 key E
++0.35 shot 06_patted
++0.2 aim 40
++1.2 hold LeftMouseButton 0.15
++0.9 status
++0.1 hold LeftMouseButton 2.5
++0.8 shot 07_reeling
++1.8 hold LeftMouseButton 1.2
++1.0 status
++0.1 shot 08_close
++0.1 key Q
++0.8 status
++0.1 shot 09_moored
++0.4 key Q
++0.8 status
++0.1 shot 10_moored
++0.1 panel 3
++0.7 shot 11_moons
++0.2 quit

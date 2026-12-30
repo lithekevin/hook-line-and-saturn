@@ -1,0 +1,4 @@
+# another version of the game: the host says no
+4 shot 01_refused
++0.2 status
++0.2 quit

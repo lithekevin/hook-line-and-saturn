@@ -1,0 +1,8 @@
+# host for join1: a small planet, open on the network
+1 mass 40000
++0.1 purse 900
++0.1 bot 0.7 noshop
+14 status
+24 status
+34 status
++4 quit

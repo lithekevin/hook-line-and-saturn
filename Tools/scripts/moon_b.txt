@@ -1,0 +1,11 @@
+# opens it again: are they there, do they pass over home, can one be ridden
+0.5 load mm
++2 status
++0.2 shot 1
++0.2 bot 0.6 noshop
++4 ride 0 20
++8 shot 2
++1 status
++22 shot 3
++0.2 status
++0.5 quit

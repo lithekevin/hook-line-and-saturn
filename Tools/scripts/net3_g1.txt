@@ -1,0 +1,9 @@
+# waits until the host is done with it, and says why it is back on the title screen
+4 status
++15 ui
++0.2 shot 01
++3 ui
++3 ui
++3 ui
++0.2 shot 02
++0.2 quit

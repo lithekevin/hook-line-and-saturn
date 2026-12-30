@@ -1,0 +1,17 @@
+# the first seconds of a later trip: the hint, holding the 1, the workshop
+0.3 load d3_3
++0.2 sector 2
++0.1 look 25 0
++2.5 shot 01_start
++0.2 hold One 0.9
++0.5 shot 02_buying
++0.7 status
++0.2 hold Two 0.6
++0.7 shot 03_line
++0.3 panel 0
++0.9 shot 04_workshop
++0.2 panel 2
++0.9 shot 05_build
++0.2 close
++0.5 status
++0.2 quit

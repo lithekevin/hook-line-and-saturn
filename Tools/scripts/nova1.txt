@@ -1,0 +1,26 @@
+# letting a planet go on purpose
+1.5 mass 6e11
++0.1 levels 30
++0.1 machines 14
++0.1 place
++0.1 stars 48
++0.1 dust 60
++1.2 shot 00_before
++0.1 nova
++0.6 shot 01_t06
++1.4 shot 02_t20
++1.6 shot 03_t36
++1.1 shot 04_t47
++0.9 shot 05_t56
++0.6 shot 06_t62
++0.9 shot 07_t71
++1.4 shot 08_t85
++3.0 shot 09_t115
++0.2 click 960 829
++0.8 shot 10_spend
++0.2 click 1599 958
++0.35 shot 11_new
++1.2 shot 12_new
++2.5 shot 13_new
++0.2 status
++0.2 quit

@@ -1,0 +1,8 @@
+# noisy: a shower and a busy test player
+1 mass 4e6
++0.1 levels 30
++0.1 machines 10
++0.1 place
++0.1 bot 0.9
++0.5 shower
++40 quit

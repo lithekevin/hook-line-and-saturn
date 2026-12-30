@@ -1,0 +1,20 @@
+# the same at 30 frames a second
+1 exec t.MaxFPS 30
+2 purse 5000
++0.1 mass 20000
++0.5 status
++0.2 hold Gamepad_Special_Left 0.1
++0.7 ui
+# into the corner first, then over the button
++0.1 hold Gamepad_LeftX 2 -1
++0.01 hold Gamepad_LeftY 2 1
++2.3 hold Gamepad_LeftX 0.733 1
++1.0 hold Gamepad_LeftY 1.23 -0.5
++1.8 ui
++0.1 shot 01_over
++0.2 hold Gamepad_FaceButton_Bottom 0.1
++0.4 status
++0.1 shot 02_bought
++0.2 hold Gamepad_FaceButton_Bottom 0.1
++0.4 status
++0.2 quit

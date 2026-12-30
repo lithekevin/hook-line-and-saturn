@@ -1,0 +1,17 @@
+# title screen and its pages, by clicking
+3 shot 00_title
++0.2 click 250 484
++0.6 shot 01_worlds
++0.2 click 250 558
++0.8 shot 02_join
++2 shot 03_join_after
++0.2 click 250 632
++0.6 shot 04_settings
++0.2 click 250 706
++0.6 shot 05_help
++0.2 click 250 780
++0.6 shot 06_credits
++0.2 ui
++0.2 key Escape
++4 shot 07_title_later
++0.3 quit

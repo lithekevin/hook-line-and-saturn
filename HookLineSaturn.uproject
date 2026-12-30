@@ -1,0 +1,24 @@
+{
+	"FileVersion": 3,
+	"EngineAssociation": "5.9",
+	"Category": "Games",
+	"Description": "A co-op incremental game about fishing for planets.",
+	"Modules": [
+		{ "Name": "Saturn", "Type": "Runtime", "LoadingPhase": "Default" },
+		{ "Name": "SaturnEditor", "Type": "Editor", "LoadingPhase": "Default" }
+	],
+	"Plugins": [
+		{ "Name": "ProceduralMeshComponent", "Enabled": true },
+		{ "Name": "EnhancedInput", "Enabled": true },
+		{ "Name": "OnlineSubsystem", "Enabled": true },
+		{ "Name": "OnlineSubsystemUtils", "Enabled": true },
+		{ "Name": "OnlineSubsystemNull", "Enabled": false },
+		{ "Name": "AndroidFileServer", "Enabled": false },
+		{ "Name": "NNEDenoiser", "Enabled": false },
+		{ "Name": "OnlineSubsystemSteam", "Enabled": true, "SupportedTargetPlatforms": [ "Win64" ] },
+		{ "Name": "SteamSockets", "Enabled": true, "SupportedTargetPlatforms": [ "Win64" ] },
+		{ "Name": "PythonScriptPlugin", "Enabled": true, "TargetAllowList": [ "Editor" ] },
+		{ "Name": "EditorScriptingUtilities", "Enabled": true, "TargetAllowList": [ "Editor" ] }
+	],
+	"TargetPlatforms": [ "Windows" ]
+}

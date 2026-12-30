@@ -1,0 +1,29 @@
+# a whole catch with a real mouse: aim, click, hold, let go, hold ...
+2.5 levels 3
++0.1 aim 60
++1.6 status
++0.1 hold LeftMouseButton 0.15
++1.0 status
++0.1 shot 01_hooked
++0.2 hold LeftMouseButton 1.1
++1.4 hold LeftMouseButton 1.0
++0.6 shot 02_reel
++0.7 hold LeftMouseButton 1.0
++1.3 hold LeftMouseButton 1.0
++1.3 hold LeftMouseButton 1.0
++1.3 hold LeftMouseButton 1.0
++0.5 status
++0.8 hold LeftMouseButton 1.0
++1.3 hold LeftMouseButton 1.0
++1.3 hold LeftMouseButton 1.0
++1.3 hold LeftMouseButton 1.0
++1.3 hold LeftMouseButton 1.0
++1.3 hold LeftMouseButton 1.0
++1.0 shot 03_later
++0.1 status
++0.4 hold LeftMouseButton 1.0
++1.3 hold LeftMouseButton 1.0
++1.3 hold LeftMouseButton 1.0
++1.3 hold LeftMouseButton 1.0
++1.0 status
++0.2 quit

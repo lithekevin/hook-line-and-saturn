@@ -1,0 +1,5 @@
+# the next day: is the planet still there
+9 shot 01_planets
++8 shot 02_again
++0.2 status
++0.5 quit

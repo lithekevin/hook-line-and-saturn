@@ -1,0 +1,17 @@
+# where does the memory go: a late planet, everything loaded, eight times speed
+1 exec t.MaxFPS 200
++0.1 sector 4
++0.2 mass 3e17
++0.1 levels 190
++0.1 machines 100
++0.1 place
++0.1 stars 48
++0.1 bot 0.8 noshop
++0.1 speed 8
+120 status
++0.1 exec obj list
+600 status
+1200 status
+1800 status
++0.1 exec obj list
++8 quit

@@ -1,0 +1,23 @@
+# the last seconds of a Whopper, picture by picture
+1.5 mass 6e10
++0.1 levels 38 122
++0.1 machines 30
++0.1 place
++0.1 stars 48
++0.4 look 40 180
++0.1 whopper
++8.9 anchors
++1.4 heave
++4.55 shot 01
++0.12 shot 02
++0.12 shot 03
++0.12 shot 04
++0.12 shot 05
++0.15 shot 06
++0.2 shot 07
++0.25 shot 08
++0.3 shot 09
++0.4 shot 10
++0.5 shot 11
++0.8 shot 12
++0.2 quit

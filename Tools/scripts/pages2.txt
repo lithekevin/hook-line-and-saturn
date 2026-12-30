@@ -1,0 +1,46 @@
+# all pages with a planet in full swing
+0.5 mass 2e7
+0.55 purse 5e5
+0.6 levels 8 48
+0.65 stars 21
+0.7 machines 12
+0.75 place
+0.8 almanac 0.6
+0.85 contracts
+1.0 moon 0 3 0
+1.1 moon 1 9 1
+1.2 dust 60
+2.0 panel 0
+2.90 shot p00
+3.00 close
+3.2 panel 1
+4.10 shot p01
+4.20 close
+4.4 panel 2
+5.30 shot p02
+5.40 close
+5.6 panel 3
+6.50 shot p03
+6.60 close
+6.8 panel 4
+7.70 shot p04
+7.80 close
+8.0 panel 5
+8.90 shot p05
+9.00 close
+9.2 panel 6
+10.10 shot p06
+10.20 close
+10.4 panel 7
+11.30 shot p07
+11.40 close
+11.6 panel 9
+12.50 shot p09
+12.60 close
+12.8 panel 10
+13.70 shot p10
+13.80 close
+14.0 panel 11
+14.90 shot p11
+15.00 close
+15.7 quit

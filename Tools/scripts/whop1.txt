@@ -1,0 +1,31 @@
+# the first Whopper from start to finish, played by the bot with the levels people have by then
+1.5 mass 6e10
++0.1 levels 38 122
++0.1 machines 30
++0.1 place
++0.1 stars 48
++0.4 look 40 180
++0.1 whopper
++2.5 shot 00_coming
++5.9 shot 01_fight
++0.1 bot 0.9 noshop
++3 shot 02_post
++3 shot 03_post
++3 shot 04_post
++3 shot 05_post
++0.1 anchors
++1.2 shot 06_heave
++1.5 shot 07_heave
++1.5 shot 08_heave
++1.5 shot 09_heave
++0.1 status
++0.1 heave
++1 shot 10_falling
++2.8 shot 11_falling
++1.4 shot 12_impact
++1.0 shot 13_nova
++2.6 shot 14_nova
++2.2 shot 15_boom
++3.5 shot 16_card
++0.2 status
++0.2 quit

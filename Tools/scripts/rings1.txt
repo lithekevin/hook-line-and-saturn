@@ -1,0 +1,16 @@
+# landing rings and dust close to the camera on a middling planet
+1 exec t.MaxFPS 60
++0.1 mass 4e9
++0.1 levels 60
++0.1 stars 12
++0.5 shower
++0.1 bot 0.9 noshop
++4 shot 01
++2 shot 02
++2 shot 03
++2 shot 04
++2 shot 05
++2 shot 06
++2 shot 07
++2 shot 08
++1.5 quit

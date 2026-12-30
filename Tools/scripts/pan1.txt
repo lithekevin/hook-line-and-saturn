@@ -1,0 +1,39 @@
+# every panel on a planet that is well under way
+1.5 mass 3e8
++0.1 purse 45600
++0.1 levels 18
++0.1 machines 12
++0.1 place
++0.1 stars 48
++0.1 perks 9
++0.1 almanac 0.7
++0.1 contracts
++0.1 moon 0 2 0
++0.1 moon 1 11 1
++0.1 moon 2 20 0
++0.3 panel 0
++0.6 shot 00_workshop
++0.1 panel 1
++0.5 shot 01_chart
++0.1 panel 2
++0.5 shot 02_build
++0.1 panel 3
++0.5 shot 03_moons
++0.1 panel 4
++0.5 shot 04_lures
++0.1 panel 5
++0.5 shot 05_almanac
++0.1 panel 6
++0.5 shot 06_nebula
++0.1 panel 7
++0.5 shot 07_crew
++0.1 panel 9
++0.5 shot 09_menu
++0.1 panel 10
++0.5 shot 10_settings
++0.1 panel 11
++0.5 shot 11_help
++0.1 close
++0.2 away 27000
++1.6 shot 12_away
++0.2 quit

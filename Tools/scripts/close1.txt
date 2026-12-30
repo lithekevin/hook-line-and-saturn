@@ -1,0 +1,11 @@
+# plays until somebody closes the window
+1 bot 0.9
+8 status
+12 status
+16 status
+18 status
+19 status
+20 status
+21 status
+22 status
++60 quit

@@ -1,0 +1,19 @@
+# landings and dust from close by, and machines at work
+1.5 mass 4e7
++0.1 levels 24 40
++0.1 machines 12
++0.1 place
++0.1 stars 40
++0.2 bot 0.95 noshop
++5 shot 01
++3 shot 02
++3 shot 03
++0.1 shower
++3 shot 04
++2 shot 05
++2 shot 06
++0.1 bot off
++0.3 goto lighthouse
++0.7 shot 07
++0.2 status
++0.2 quit

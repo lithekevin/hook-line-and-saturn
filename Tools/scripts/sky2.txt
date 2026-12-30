@@ -1,0 +1,36 @@
+# everything new in the sky: events, bombs, giants, quake, geyser, lightning, bolas
+0.5 mass 2e7
+0.55 purse 5e5
+0.6 levels 8 48
+0.65 stars 48
+0.7 machines 12
+0.75 place
+0.8 almanac 0.6
+0.85 contracts
+1.0 bot 0.7 noshop
+3.0 event 1
+6.20 shot e1_0
+7.50 shot e1_1
+8.80 shot e1_2
+10.10 shot e1_3
+12.0 event 4
+15.20 shot e4_0
+16.50 shot e4_1
+17.80 shot e4_2
+19.10 shot e4_3
+21.0 event 5
+24.20 shot e5_0
+25.50 shot e5_1
+26.80 shot e5_2
+28.10 shot e5_3
+30.0 event 6
+33.20 shot e6_0
+34.50 shot e6_1
+35.80 shot e6_2
+37.10 shot e6_3
+39.0 event 7
+42.20 shot e7_0
+43.50 shot e7_1
+44.80 shot e7_2
+46.10 shot e7_3
+48.0 quit

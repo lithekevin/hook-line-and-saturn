@@ -1,0 +1,33 @@
+# every page at an unusual size
+3 mass 4e8
++0.1 levels 30
++0.1 machines 3
++0.1 place
++0.1 purse 5e8
++0.1 stars 14
++0.1 perks 9
++0.1 almanac 12
++0.1 dust 40
++1.2 shot 00_hud
++0.1 panel 0
++0.6 shot 10_workshop
++0.1 panel 1
++0.8 shot 11_chart
++0.1 panel 2
++0.6 shot 12_build
++0.1 panel 4
++0.6 shot 14_lures
++0.1 panel 5
++0.6 shot 15_almanac
++0.1 panel 6
++0.8 shot 16_nebula
++0.1 panel 7
++0.6 shot 17_crew
++0.1 panel 10
++0.6 shot 18_settings
++0.1 panel 11
++0.6 shot 19_help
++0.1 close
++0.2 menu
++0.6 shot 20_menu
++0.2 quit

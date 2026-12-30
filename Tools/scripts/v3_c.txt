@@ -1,0 +1,17 @@
+# a guest who plays along to the end of the boss
+0.5 exec t.MaxFPS 60
++0.5 bot 0.6 noshop
++8 status
++2 shot 01
++3 shot 02
++3 shot 03
++4 shot 04
++6 shot 05
++4 shot 06
++4 shot 07
++4 shot 08
++4 shot 09
++2 status
++8 shot 10
++4 status
++60 quit

@@ -1,0 +1,8 @@
+# the first start of somebody who has just unpacked the game
+3 status
++0.2 ui
++0.1 shot 01_title
++0.5 click 250 484
++0.9 shot 02_planets
++0.2 ui
++0.5 quit

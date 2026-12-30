@@ -1,0 +1,21 @@
+# host with three busy guests: how long a frame takes
+2 mass 5e9
++0.1 levels 60
++0.1 stars 40
++0.1 machines 12
++0.1 place
++0.1 place
++0.1 place
++0.1 place
++0.1 place
++0.2 bot 0.85 noshop
++15 status
++0.1 perf start host_four
++9 perf stop host_four
++0.2 shot 01_host
++0.1 shower
++2 perf start host_shower
++6 perf stop host_shower
++0.2 shot 02_host
++0.1 status
++3 quit

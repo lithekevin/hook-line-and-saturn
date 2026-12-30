@@ -1,0 +1,19 @@
+# first swings of version 2: a bot that does not shop, pictures all along
+1.0 look 24
+4.0 shot a_start
+4.2 bot 0.8 noshop
+6.0 shot b
+7.0 shot c
+8.0 shot d
+8.6 shot e
+9.2 shot f
+10.0 shot g
+10.6 shot h
+11.4 shot i
+12.0 status
+14.0 shot j
+16.0 shot k
+18.0 shot l
+20.0 status
+20.2 shot m
+21 quit

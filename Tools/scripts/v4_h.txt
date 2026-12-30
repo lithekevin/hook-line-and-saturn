@@ -1,0 +1,31 @@
+# host of four who are all over the planet; the big one is called: does everybody come, and is it beaten
+0.5 exec t.MaxFPS 60
++0.1 sector 2
++0.1 mass 4e21
++0.1 levels 14 236
++0.1 stars 48
++0.1 machines 30
++0.1 place
++0.1 place
++0.1 moon 0 5 0
++0.1 moon 1 8 1
+29 status
+30 whopper
++0.7 shot h01
++0.6 shot h02
++0.6 shot h03
++0.6 shot h04
++0.6 shot h05
++0.6 shot h06
++0.6 shot h07
++0.6 shot h08
++0.6 status
++2 bot 0.6 noshop
++4 shot h09
++5 shot h10
++1 status
++12 status
++12 status
++12 status
++1 shot h11
++1 quit
