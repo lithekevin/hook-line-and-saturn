@@ -5,6 +5,7 @@ public class Saturn : ModuleRules
 	public Saturn(ReadOnlyTargetRules Target) : base(Target)
 	{
 		PCHUsage = PCHUsageMode.UseExplicitOrSharedPCHs;
+		bUseUnity = false;                       // every file by itself: joined files share names, and which ones are joined depends on git
 		PublicIncludePaths.Add(ModuleDirectory);
 
 		PublicDependencyModuleNames.AddRange(new string[]

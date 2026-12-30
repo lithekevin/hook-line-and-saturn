@@ -2,7 +2,7 @@
 
 A co-op incremental game about fishing for planets, for 1 to 4 players. Unreal Engine 5.9, C++.
 
-- **Download:** `HookLineAndSaturn-2.0-Windows.zip` from the [latest release](../../releases/latest); unpack the whole folder, start `HookLineSaturn.exe`
+- **Download:** `HookLineAndSaturn-2.0.1-Windows.zip` from the [latest release](../../releases/latest); unpack the whole folder, start `HookLineSaturn.exe`
 - Playing it: [Docs/PLAYERS.txt](Docs/PLAYERS.txt) (this is also the READ ME of the finished game)
 - How it is meant to work, all rules and numbers: [Docs/DESIGN.md](Docs/DESIGN.md)
 

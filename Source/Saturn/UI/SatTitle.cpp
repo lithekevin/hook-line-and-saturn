@@ -107,7 +107,7 @@ void SSatRoot::Title(FSatCanvas& U)
 	const float Ny = U.Size.Y - 92.f;
 	U.Text(TEXT("Your name"), X, Ny - 16.f, ESatFont::Semi, 18.f, Sand, 0, 1.f);
 	if (TextField(U, SatId(TEXT("name")), FSatRect(X, Ny, 316.f, 48.f), NameText, TEXT("Angler"), 18, true) || (Field != SatId(TEXT("name")) && NameText != USatSettings::Get()->Name)) { USatSettings::Get()->Name = NameText; USatSettings::Get()->Store(); }
-	U.Text(TEXT("2.0"), U.Size.X - 26.f, U.Size.Y - 22.f, ESatFont::Medium, 16.f, Fade(Cream, 0.5f), 2);
+	U.Text(TEXT("2.0.1"), U.Size.X - 26.f, U.Size.Y - 22.f, ESatFont::Medium, 16.f, Fade(Cream, 0.5f), 2);
 
 	// pages
 	if (!bMain)

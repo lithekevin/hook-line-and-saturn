@@ -83,6 +83,8 @@ public:
 	const TArray<FSatLanGame>& Lan() const { return Found; }
 
 	// ---- Steam
+	/** Once, while the program starts: keeps the engine from switching Steam on by itself */
+	static void HoldSteam();
 	/** Steam is running, so codes can work */
 	bool SteamReady() const;
 

@@ -52,6 +52,15 @@ namespace
 		if (FParse::Value(FCommandLine::Get(), TEXT("MULTIHOME="), A) && !FIPv4Address::Parse(A, Out)) Out = FIPv4Address::Any;
 		return Out;
 	}
+	/** Sits in the place of the engine's Steam service. The engine tries that one while the program starts, and "switched off" in
+	    the settings file cannot be taken back later, because it keeps the first answer for good */
+	class FNobody final : public IOnlineFactory
+	{
+	public:
+		virtual IOnlineSubsystemPtr CreateSubsystem(FName) override { return nullptr; }
+	};
+	FNobody Nobody;
+	bool bHeld = false;
 	uint8 Check(uint32 V) { V ^= V >> 15; V *= 0x2C1B3C6Du; V ^= V >> 12; V *= 0x297A2D39u; V ^= V >> 15; return (uint8)V; }
 }
 
@@ -108,18 +117,31 @@ bool USatOnline::SteamReady() const
 	return bSteamSeen;
 }
 
+void USatOnline::HoldSteam()
+{
+	FModuleManager::LoadModuleChecked<FOnlineSubsystemModule>(TEXT("OnlineSubsystem")).RegisterPlatformService(SteamName, &Nobody);
+	bHeld = true;
+}
+
 bool USatOnline::SteamOn(FString& Why)
 {
 	if (bSteam) return true;
 	if (!SteamReady()) { Why = TEXT("Steam is not running. Start it and try again."); return false; }
 	// a finished build has to say by itself which game it is; Steam also takes this from a file next to the program
 	int32 App = 0;
-	if (GConfig->GetInt(TEXT("OnlineSubsystemSteam"), TEXT("SteamDevAppId"), App, GEngineIni) && App > 0 && FPlatformMisc::GetEnvironmentVariable(TEXT("SteamAppId")).IsEmpty())
+	const FString Had = FPlatformMisc::GetEnvironmentVariable(TEXT("SteamAppId"));
+	if (GConfig->GetInt(TEXT("OnlineSubsystemSteam"), TEXT("SteamDevAppId"), App, GEngineIni) && App > 0 && (Had.IsEmpty() || Had == TEXT("0")))
 		FPlatformMisc::SetEnvironmentVar(TEXT("SteamAppId"), *FString::FromInt(App));
-	// it is switched off in the settings file, so that nothing happens until now
-	GConfig->SetBool(TEXT("OnlineSubsystemSteam"), TEXT("bEnabled"), true, GEngineIni);
+	// the engine's service may take its place now, and after it the sockets, which looked for it in vain when the program started
+	FModuleManager& Modules = FModuleManager::Get();
+	if (IModuleInterface* Service = Modules.LoadModule(TEXT("OnlineSubsystemSteam")); Service && bHeld)
+	{
+		Modules.LoadModuleChecked<FOnlineSubsystemModule>(TEXT("OnlineSubsystem")).UnregisterPlatformService(SteamName);
+		Service->StartupModule();
+		bHeld = false;
+	}
 	IOnlineSubsystem* S = IOnlineSubsystem::Get(SteamName);
-	if (IModuleInterface* M = S ? FModuleManager::Get().GetModule(TEXT("SteamSockets")) : nullptr) M->StartupModule();
+	if (IModuleInterface* M = S ? Modules.LoadModule(TEXT("SteamSockets")) : nullptr) M->StartupModule();
 	const bool bSockets = S && ISocketSubsystem::Get(TEXT("SteamSockets")) != nullptr;
 	if (!bSockets)
 	{

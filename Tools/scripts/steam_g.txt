@@ -1,0 +1,12 @@
+# joins the first account of the stand-in with its code. Only for Tools/fakesteam.sh
+9 click 250 558
++0.9 click 960 268
++0.2 type TQVN-RNSZ
++0.3 shot 01_code
++0.2 click 1525 266
++1.5 ui
+22 status
++0.1 shot 02_in
+34 status
++0.1 shot 03_later
+46 quit
